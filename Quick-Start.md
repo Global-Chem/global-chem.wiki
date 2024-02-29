@@ -1,0 +1,36 @@
+Here you will learn how to install the initial package, build the initial network, print it out, and perform some analysis. 
+
+### Install the Package(s)
+
+GlobalChem is the graph network that has no dependencies and it's functionality built within the main object.
+
+GlobalChemExtensions  has a dependency network that is too cumbersome to deal with but has additional functionality for cheminformaticians (or anyone really) to perform analysis on chemical data including the GlobalChem Graph network. 
+
+The best way to interact with our API is to use one our official library distributed on PyPi
+
+```python
+
+# Install via pip
+pip install global-chem 
+
+# Install the Extension Package
+pip install global-chem[extensions]
+
+```
+
+### Additional Dependency Features
+
+Not everyone wants to install everything into their local environment which can be a very hefty especially something as large as GlobalChemTo combat this we partitioned some of the applications dependencies into different package dependencies that can be installed with the extra function from `setuptools`. Please refer to the master extension list about which app depends on where.
+
+
+```python
+
+pip install 'global-chem[graphing]'
+pip install 'global-chem[forcefields]'
+pip install 'global-chem[bioinformatics]'
+pip install 'global-chem[cheminformatics]'
+pip install 'global-chem[quantum_chemistry]'
+pip install 'global-chem[development_operations]'
+pip install 'global-chem[all]'
+
+```
