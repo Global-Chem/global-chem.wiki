@@ -8,6 +8,7 @@ GlobalChemExtensions  has a dependency network that is too cumbersome to deal wi
 
 The best way to interact with our API is to use one our official library distributed on PyPi
 
+code
 ```python
 
 # Install via pip
@@ -22,7 +23,7 @@ pip install global-chem[extensions]
 
 Not everyone wants to install everything into their local environment which can be a very hefty especially something as large as GlobalChemTo combat this we partitioned some of the applications dependencies into different package dependencies that can be installed with the extra function from `setuptools`. Please refer to the master extension list about which app depends on where.
 
-
+code
 ```python
 
 pip install 'global-chem[graphing]'
@@ -40,13 +41,15 @@ Good to know: global-chem-extensions dependencies are not linked to any specific
 
 To build the GlobalChem Graph network we first import the package, initialize the class, and call the function :
 
-```python code                                                
+code
+```python                                                 
 
 gc = GlobalChem()
 gc.build_global_chem_network(print_output=True)
 
 ```
 output
+```
 
 'global_chem': {
     'children': [
@@ -63,3 +66,5 @@ output
     'node_value': <global_chem.global_chem.Node object at 0x10f60eed0>,
     'parents': []
 }, etc.
+
+```
