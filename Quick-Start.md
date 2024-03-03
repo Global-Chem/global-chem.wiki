@@ -106,3 +106,30 @@ global_chem──├environment─emerging_perfluoroalkyls
                                          └rings_in_drugs
                                         
 ```
+
+### GlobalChem Extensions Access Nodes and Perform a PCA  and Radial Analysis:
+
+Let's have some fun. Let's access a node and perform some PCA Analysis. We want to test whether an object functional groups share some similarity some arbitrary features and try to determine what those features specifically are. This will help understand features of relevance for small molecules.
+ 
+We are going to look at the list of the molecules in pihkal because it's a pretty comprehensive list of what's on the drug market currently published on the wikipedia page. This will help us identify
+
+PCA Analysis
+
+code
+```python
+
+from global_chem import GlobalChem
+from global_chem_extensions import GlobalChemExtensions
+
+gc = GlobalChem()
+gc.build_global_chem_network(print_output=False, debugger=False)
+smiles_list = list(gc.get_node_smiles('pihkal').values())
+
+GlobalChemExtensions().node_pca_analysis(smiles_list, save_file=False)
+
+```
+plot
+
+```python
+
+![Screenshot of PCA Analysis.](https://globalchem.gitbook.io/globalchem-your-chemical-graph-network/quick-start#globalchem-building-the-globalchem-graph-network)
