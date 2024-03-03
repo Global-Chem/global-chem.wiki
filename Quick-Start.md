@@ -74,7 +74,7 @@ code
 ```python
 gc.print_globalchem_network()
 ```
-
+output
 ```python
 
                                 ┌solvents─common_organic_solvents
