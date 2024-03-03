@@ -36,4 +36,4 @@ pip install 'global-chem[all]'
 ```
 Good to know: global-chem-extensions dependencies are not linked to any specific versions in hopes for flexibility of other development environments.
 
-# GlobalChem: Building the GlobalChem Graph Network
+### GlobalChem: Building the GlobalChem Graph Network
