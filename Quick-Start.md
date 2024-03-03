@@ -46,3 +46,20 @@ gc = GlobalChem()
 gc.build_global_chem_network(print_output=True)
 
 ```
+output
+
+'global_chem': {
+    'children': [
+        'environment',
+        'miscellaneous',
+        'organic_synthesis',
+        'medicinal_chemistry',
+        'narcotics',
+        'interstellar_space',
+        'proteins',
+        'materials'
+    ],
+    'name': 'global_chem',
+    'node_value': <global_chem.global_chem.Node object at 0x10f60eed0>,
+    'parents': []
+}, etc.
