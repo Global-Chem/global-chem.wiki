@@ -1,5 +1,3 @@
-
-<img width="664" alt="Screen Shot 2022-02-24 at 8 43 47 AM" src="https://github.com/Global-Chem/global-chem/assets/90089876/443bd788-93fc-427f-b303-16bfbd13d8dd">
 Here you will learn how to install the initial package, build the initial network, print it out, and perform some analysis. 
 
 ### Install the Package(s)
