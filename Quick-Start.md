@@ -130,6 +130,4 @@ GlobalChemExtensions().node_pca_analysis(smiles_list, save_file=False)
 ```
 plot
 
-```python
-
-![Screenshot of PCA Analysis.](https://globalchem.gitbook.io/globalchem-your-chemical-graph-network/quick-start#globalchem-building-the-globalchem-graph-network)
+![PXL_20240303_190043627~2](https://github.com/Global-Chem/global-chem/assets/90089876/fe53799f-d185-4bc5-a23a-637bd8ffadb6)
