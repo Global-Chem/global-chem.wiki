@@ -130,4 +130,6 @@ GlobalChemExtensions().node_pca_analysis(smiles_list, save_file=False)
 ```
 plot
 
-![PXL_20240303_190043627~2](https://github.com/Global-Chem/global-chem/assets/90089876/fe53799f-d185-4bc5-a23a-637bd8ffadb6)
+<img width="664" alt="Graph" src="https://github.com/Global-Chem/global-chem/assets/90089876/a7886b24-3c85-4a62-8e8f-7bb724bc1ab9">
+
+
