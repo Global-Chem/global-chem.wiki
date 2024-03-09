@@ -24,13 +24,13 @@ pip install global-chem[extensions]
 Not everyone wants to install everything into their local environment which can be a very hefty especially something as large as GlobalChemTo combat this we partitioned some of the applications dependencies into different package dependencies that can be installed with the extra function from `setuptools`. Please refer to the master extension list about which app depends on where.
 
 
-* cheminformatics 
-* bioinformatics 
-* quantum_chemistry 
-* development_operations
-* forcefields
-* graphing
-* all - All the extensions
+* **cheminformatics** 
+* **bioinformatics** 
+* **quantum_chemistry** 
+* **development_operations**
+* **forcefields**
+* **graphing**
+* **all** - All the extensions
 
 code
 ```python
