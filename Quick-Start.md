@@ -122,7 +122,7 @@ Let's have some fun. Let's access a node and perform some PCA Analysis. We want 
  
 We are going to look at the list of the molecules in pihkal because it's a pretty comprehensive list of what's on the drug market currently published on the wikipedia page. This will help us identify
 
-PCA Analysis
+**PCA Analysis**
 
 code
 ```python
@@ -141,7 +141,7 @@ plot
 
 <img width="664" alt="Graph" src="https://github.com/Global-Chem/global-chem/assets/90089876/a7886b24-3c85-4a62-8e8f-7bb724bc1ab9">
 
-Radial Analysis
+**Radial Analysis**
 
 Let's have a look at how a list of emerging perfluoroalkyls to the rest of the nodes in the network using a radial analysis. For more details on the Radial Analysis algorithm please head over to the page. 
 
@@ -164,7 +164,7 @@ If we have a quick look at the list of Pihkal, we can see that they are very sim
 
 ![newplot - 2022-02-20T095100 543](https://github.com/Global-Chem/global-chem/assets/90089876/59fbddda-e3fe-45db-92ee-677dcda1c456)
 
-Enjoy
+**Enjoy**
 
 Read more of the documentation or just start playing around with the data. This data takes some time to digest so patience is necessary when building you're own networks as well. Happy cheminformatics. 
 
