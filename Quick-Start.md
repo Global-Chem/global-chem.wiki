@@ -132,4 +132,31 @@ plot
 
 <img width="664" alt="Graph" src="https://github.com/Global-Chem/global-chem/assets/90089876/a7886b24-3c85-4a62-8e8f-7bb724bc1ab9">
 
+Radial Analysis
+
+Let's have a look at how a list of emerging perfluoroalkyls to the rest of the nodes in the network using a radial analysis. For more details on the Radial Analysis algorithm please head over to the page. 
+
+code
+```python
+from global_chem_extensions import GlobalChemExtensions
+
+gc = GlobalChem()
+gc.build_global_chem_network(print_output=False, debugger=False)
+
+smiles_list = list(gc.get_node_smiles('pihkal').values())
+GlobalChemExtensions().sunburst_chemical_list(smiles_list, save_file=False)
+
+```
+plot
+
+![newplot - 2022-02-24T085008 217](https://github.com/Global-Chem/global-chem/assets/90089876/5d32fc76-df61-4bcf-ae51-115c0f5fce7c)
+
+If we have a quick look at the list of Pihkal, we can see that they are very similar to the covalent warheads. More nodes, and more in-ferment can be made about the data and up to the user verify :). 
+
+![newplot - 2022-02-20T095100 543](https://github.com/Global-Chem/global-chem/assets/90089876/59fbddda-e3fe-45db-92ee-677dcda1c456)
+
+Enjoy
+
+Read more of the documentation or just start playing around with the data. This data takes some time to digest so patience is necessary when building you're own networks as well. Happy cheminformatics. 
+
 
