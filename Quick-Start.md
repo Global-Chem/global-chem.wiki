@@ -2,9 +2,9 @@ Here you will learn how to install the initial package, build the initial networ
 
 ### Install the Package(s)
 
-GlobalChem is the graph network that has no dependencies and it's functionality built within the main object.
+**GlobalChem** is the graph network that has no dependencies and it's functionality built within the main object.
 
-GlobalChemExtensions  has a dependency network that is too cumbersome to deal with but has additional functionality for cheminformaticians (or anyone really) to perform analysis on chemical data including the GlobalChem Graph network. 
+**GlobalChemExtensions**  has a dependency network that is too cumbersome to deal with but has additional functionality for cheminformaticians (or anyone really) to perform analysis on chemical data including the GlobalChem Graph network. 
 
 The best way to interact with our API is to use one our official library distributed on PyPi
 
