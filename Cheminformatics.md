@@ -84,7 +84,7 @@ Output:
 ['benzene']
 ```
 
-Classify Bigger SMILES
+#### Classify Bigger SMILES
 
 If you would like to classify a bigger SMILES then GlobalChem will use the BRICS module to fragment the molecule into easier bitvector fragments and do comparisons using tanimoto similarity to achieve a viable functional group space. It follows the same concept of passing in a node to determine the bit vector chemical space to explore. 
 
