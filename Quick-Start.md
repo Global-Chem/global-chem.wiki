@@ -1,6 +1,6 @@
 Here you will learn how to install the initial package, build the initial network, print it out, and perform some analysis. 
 
-### Install the Package(s)
+### Installation
 
 **GlobalChem** is the graph network that has no dependencies and it's functionality built within the main object.
 
@@ -46,7 +46,7 @@ pip install 'global-chem[all]'
 ```
 **Good to know**: global-chem-extensions dependencies are not linked to any specific versions in hopes for flexibility of other development environments.
 
-### GlobalChem: Building the GlobalChem Graph Network
+### Access Data
 
 To build the GlobalChem Graph network we first import the package, initialize the class, and call the function :
 
@@ -116,7 +116,7 @@ global_chem──├environment─emerging_perfluoroalkyls
                                         
 ```
 
-### GlobalChem Extensions Access Nodes and Perform a PCA  and Radial Analysis:
+### Data Analysis
 
 Let's have some fun. Let's access a node and perform some PCA Analysis. We want to test whether an object functional groups share some similarity some arbitrary features and try to determine what those features specifically are. This will help understand features of relevance for small molecules.
  
