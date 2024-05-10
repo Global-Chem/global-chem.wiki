@@ -105,9 +105,143 @@ Output:
 ['benzene', 'ammonia']
 ```
 
+### SMILES to PDF And Back
 
+PDF Parsing is going to be handling by a separate package called MolPDF. It has pretty much a fixed template and is used for handling data distribution quickly so we can get a general feel of a molecule list. 
 
+The philosophy is very simple. We don't really need a template but a simple PDF document to transfer data quickly especially in the case of a supplementary information. We use the meta data stored in the PDF to store the SMILES in accordance with the images. That way it makes it easier to mine the data quickly into a python object. 
 
+#### SMILES to PDF
+
+Code: 
+
+```python
+from global_chem import GlobalChem
+from global_chem_extensions import GlobalChemExtensions
+
+gc = GlobalChem()
+cheminformatics = GlobalChemExtensions().cheminformatics()
+smiles_list = list(gc.get_node_smiles('pihkal').values())
+
+cheminformatics.smiles_to_pdf(
+    smiles=smiles_list,
+    labels = [],
+    file_name = 'molecules.pdf',
+    include_failed_smiles = True,
+    title = 'MY MOLECULES',
+)
+
+```
+
+Output:
+
+```
+Method: 'generate' Time: 4.98 seconds
+```
+
+#### PDF to SMILES
+
+Code:
+
+```python
+molecules = cheminformatics.pdf_to_smiles(
+    'molecules.pdf',
+)
+
+print (len(molecules))
+```
+
+### Drug Design Filters
+
+Most common are drug filters in reducing a dataset of large SMILES down. These filters can be cumbersome to find, compare, and code. So we extended `GlobalChemExtensions` to cover that.  We use RDKit to fetch the parameters of each molecule. 
+
+```python
+from global_chem_extensions import GlobalChemExtensions
+cheminformatics = GlobalChemExtensions().cheminformatics()
+```
+
+#### Filter a Drug by one of the Filters
+
+Code:
+
+```python
+gc.build_global_chem_network()
+smiles_list = list(gc.get_node_smiles('emerging_perfluoroalkyls').values())
+
+filtered_smiles = cheminformatics.filter_smiles_by_criteria(
+    smiles_list,
+    lipinski_rule_of_5=True,
+    ghose=False,
+    veber=False,
+    rule_of_3=False,
+    reos=False,
+    drug_like=False,
+    pass_all_filters=False
+)
+
+print (filtered_smiles)
+```
+
+Output:
+
+```
+[
+   'O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F', 
+   'O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F',
+   'O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F',
+   'O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F',
+   'FC(F)(F)C1(F)OC1(F)F', 
+   'O=C(O)C(F)(F)C(F)(F)C(F)(F)F',
+   'O=C(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F', 
+   'O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F'
+]
+```
+
+#### Lipinski Rules
+
+```
+Moleculer Weight <= 500
+LogP <= 5
+H-Bond Donor Count <= 5
+H-Bond Acceptor Count <= 10
+```
+
+#### Ghose Rules
+
+```
+Molecular weight between 160 and 480
+LogP between -0.4 and +5.6
+Atom count between 20 and 70
+Molar refractivity between 40 and 130
+```
+
+#### Veber Rules
+
+```
+Rotatable bonds <= 10
+Topological polar surface area <= 140
+```
+
+#### Rule of 3
+
+```
+Molecular weight <= 300
+LogP <= 3
+H-bond donor <= 3
+H-bond acceptor count <= 3
+Rotatable bond count <= 3
+```
+
+#### Drug-Like (QED)
+
+```
+mass < 400
+ring count > 0
+rotatable bond count < 5
+h-bond donor count <= 5
+h-bond acceptor count <= 10
+logP < 5
+```
 
 
 
